@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Blog</title>
+
+    <link rel="stylesheet" href="/style.css">
+
+</head>
+
+<body class="pagina-form">
+
+    <div class="caixa-blog">
+
+        <h1>O Maravilhoso Blog Vazio que ninguém nunca vai abrir, Director's cut!</h1>
+
+        <a href="/cadastrar_post">
+
+            <button>
+                Novo Post
+            </button>
+
+        </a>
+
+        <br><br>
+
+
+
+        <% posts.forEach(post => { %>
+
+            <div class="post">
+
+                <h2>
+                    <%= post.titulo %>
+                </h2>
+
+                <h3>
+                    <%= post.resumo %>
+                </h3>
+
+                <p>
+                    <%= post.conteudo %>
+                </p>
+
+            </div>
+
+            <br>
+
+        <% }) %>
+
+    </div>
+
+</body>
+</html>

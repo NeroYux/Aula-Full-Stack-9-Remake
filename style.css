@@ -1,0 +1,251 @@
+body {
+    margin: 0;
+    padding: 20px;
+
+    color: white;
+    font-family: Arial;
+    text-align: center;
+
+    background-image:
+        linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+        url("https://4kwallpapers.com/images/walls/thumbs_3t/26268.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+#titulo-principal {
+    color: cyan;
+    text-align: center;
+}
+
+.texto {
+    font-size: 18px;
+}
+
+.lista {
+    background-color: #2b2b2b;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.imagem {
+    width: 200px;
+    height: 120px;
+    object-fit: cover;
+
+    border-radius: 10px;
+    margin: 10px;
+
+    display: inline-block;
+}
+
+nav {
+    background-color: #111;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+a {
+    color: cyan;
+    text-decoration: none;
+    margin-right: 15px;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: yellow;
+    font-size: 18px;
+}
+
+table {
+    width: 80%;
+    border-collapse: collapse;
+    background-color: #2b2b2b;
+}
+
+th, td {
+    border: 1px solid white;
+    padding: 15px;
+    text-align: center;
+}
+
+th {
+    background-color: #111;
+}
+
+.iframe-conteudo {
+    width: 300px;
+    height: 200px;
+
+    margin: 10px;
+
+    border-radius: 10px;
+    border: 2px solid cyan;
+
+    display: inline-block;
+}
+
+#caixa-jogo {
+
+    background-color: rgba(0, 0, 0, 0.75);
+
+    padding: 30px;
+
+    border-radius: 20px;
+
+    width: 400px;
+
+    margin: auto;
+
+    text-align: center;
+
+    border: 3px solid white;
+}
+
+#pagina-jogo {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    min-height: 100vh;
+}
+
+#pagina-canvas {
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    min-height: 100vh;
+}
+
+#caixa-canvas {
+
+    text-align: center;
+}
+
+canvas {
+
+    background-color: white;
+
+    border: 2px solid black;
+}
+
+#pagina-animation {
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    min-height: 100vh;
+}
+
+#caixa-animation {
+
+    text-align: center;
+}
+
+#animationCanvas {
+
+    background-color: black;
+
+    border: 3px solid cyan;
+
+    cursor: none
+}
+
+.pagina-form {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    min-height: 100vh;
+}
+
+.caixa-form {
+
+    background-color: rgba(0, 0, 0, 0.75);
+
+    padding: 40px;
+
+    border-radius: 20px;
+
+    text-align: center;
+
+    width: 300px;
+}
+
+input {
+
+    width: 80%;
+
+    padding: 10px;
+
+    border-radius: 10px;
+
+    border: none;
+}
+
+button {
+
+    padding: 10px 20px;
+
+    border-radius: 10px;
+
+    border: none;
+
+    cursor: pointer;
+}
+
+button:hover {
+
+    background-color: cyan;
+}
+
+.caixa-blog {
+
+    width: 70%;
+
+    margin: auto;
+
+    text-align: center;
+}
+
+
+
+.post {
+
+    background-color: rgba(0, 0, 0, 0.7);
+
+    padding: 20px;
+
+    border-radius: 15px;
+
+    margin-bottom: 20px;
+}
+
+
+
+textarea {
+
+    border-radius: 10px;
+
+    padding: 10px;
+}
